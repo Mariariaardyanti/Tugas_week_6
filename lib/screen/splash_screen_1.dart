@@ -6,7 +6,9 @@ class MySplashScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Column(
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
         children: [
           Container(
             height: 200,
@@ -17,6 +19,7 @@ class MySplashScreen extends StatelessWidget {
             ),
           ),
         ],
+      ),
       ),
     ); 
   }
