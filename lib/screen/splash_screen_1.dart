@@ -15,7 +15,11 @@ class MySplashScreen extends StatelessWidget {
             width: 200,
             decoration: const BoxDecoration(
               shape: BoxShape.circle,
-              color: Colors.blue
+              color: Colors.blue,
+              image: DecorationImage(
+                image: AssetImage("assets/images/1.jpg"),
+                fit: BoxFit.cover,
+              )
             ),
           ),
         ],

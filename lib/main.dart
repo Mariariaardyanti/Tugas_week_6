@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:week_6/screen/splash_screen_1.dart';
 
 void main() {
-  runApp(const Material());
+  runApp(const MyMaterialApp());
 }
 
 class MyMaterialApp extends StatelessWidget{
