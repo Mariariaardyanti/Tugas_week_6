@@ -10,7 +10,20 @@ class Login extends StatelessWidget{
         child: Container(
           padding: const EdgeInsets.all(20.0),
           child: const Column(
-            children: [],
+            children: [
+              SizedBox(height: 40),
+              Icon(Icons.shopping_bag, size: 80, color: Colors.blue),
+              SizedBox(height: 20),
+              Text(
+                "Welcome Back!",
+                style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold),
+              ),
+              SizedBox(height: 8),
+              Text(
+                "Silakan login untuk melanjutkan",
+                style: TextStyle(fontSize: 16, color: Colors.black54),
+              )
+            ],
           ),
         )
       ),
