@@ -7,6 +7,7 @@ class Login extends StatelessWidget{
   Widget build(BuildContext context){
     return Scaffold(
       body: SingleChildScrollView(
+        child: Center(
         child: Container(
           padding: const EdgeInsets.all(20.0),
           child: const Column(
@@ -26,6 +27,7 @@ class Login extends StatelessWidget{
             ],
           ),
         )
+      ),
       ),
     );
   }
