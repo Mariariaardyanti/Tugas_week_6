@@ -6,23 +6,28 @@ class MySplashScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Colors.white, // biar kontras
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          Container(
-            height: 200,
-            width: 200,
-            decoration: const BoxDecoration(
-              shape: BoxShape.circle,
-              color: Colors.blue,
-              image: DecorationImage(
-                image: AssetImage("assets/images/1.jpg"),
-                fit: BoxFit.cover,
-              )
+          children: [
+            // 🔵 Gambar bulat
+            Container(
+              height: 200,
+              width: 200,
+              decoration: const BoxDecoration(
+                shape: BoxShape.circle,
+                color: Colors.blue,
+                image: DecorationImage(
+                  image: AssetImage("assets/images/1.jpg"),
+                  fit: BoxFit.cover,
+                ),
+              ),
             ),
-          ),
-          const SizedBox(height: 40),
+
+            const SizedBox(height: 40),
+
+            // ✨ Teks Welcome
             const Text(
               "Welcome",
               style: TextStyle(
@@ -31,9 +36,58 @@ class MySplashScreen extends StatelessWidget {
                 color: Colors.black87,
               ),
             ),
-        ],
+
+            const SizedBox(height: 10),
+
+            // 💬 Subtitle
+            const Text(
+              "Forget to bring your wallet?\nDon't worry, shop digitally with us!",
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                fontSize: 16,
+                color: Colors.black54,
+              ),
+            ),
+
+            const SizedBox(height: 20),
+
+            // ⚪ Bullet indikator
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                // Bullet aktif
+                Container(
+                  height: 10,
+                  width: 10,
+                  decoration: const BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Color.fromARGB(255, 53, 123, 199), // hijau lembut
+                  ),
+                ),
+                const SizedBox(width: 8), // jarak antar bullet
+                // Bullet nonaktif
+                Container(
+                  height: 10,
+                  width: 10,
+                  decoration: const BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Color.fromARGB(255, 184, 216, 227), // abu terang
+                  ),
+                ),
+                const SizedBox(width: 8),
+                Container(
+                  height: 10,
+                  width: 10,
+                  decoration: const BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Color.fromARGB(255, 184, 216, 227), // abu terang
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ),
       ),
-      ),
-    ); 
+    );
   }
-  }
+}
