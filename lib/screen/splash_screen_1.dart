@@ -76,11 +76,31 @@ class MySplashScreen extends StatelessWidget {
                 ),
               ],
             ),
-            const SizedBox(height: 40),
-ElevatedButton(
-  onPressed: () {},
-  child: const Text("Continue"),
-),
+            const SizedBox(height: 40), 
+            Container(
+              margin: const EdgeInsets.only(left: 150, right: 150),
+              child: SizedBox(
+                width: double.infinity,
+                height: 30,
+                child: ElevatedButton(
+                  onPressed: () {},
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: const Color.fromARGB(255, 53, 123, 199),
+                    foregroundColor: Colors.white,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                  ),
+                  child: const Text(
+                    "Continue",
+                    style: TextStyle(
+                      fontSize: 15,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                ),
+              ),
+            ),
           ],
         ),
       ),
