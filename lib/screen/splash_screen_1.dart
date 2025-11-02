@@ -11,7 +11,6 @@ class MySplashScreen extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            // 🔵 Gambar bulat
             Container(
               height: 200,
               width: 200,
@@ -26,8 +25,6 @@ class MySplashScreen extends StatelessWidget {
             ),
 
             const SizedBox(height: 40),
-
-            // ✨ Teks Welcome
             const Text(
               "Welcome",
               style: TextStyle(
@@ -38,8 +35,6 @@ class MySplashScreen extends StatelessWidget {
             ),
 
             const SizedBox(height: 10),
-
-            // 💬 Subtitle
             const Text(
               "Forget to bring your wallet?\nDon't worry, shop digitally with us!",
               textAlign: TextAlign.center,
@@ -48,14 +43,10 @@ class MySplashScreen extends StatelessWidget {
                 color: Colors.black54,
               ),
             ),
-
             const SizedBox(height: 20),
-
-            // ⚪ Bullet indikator
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                // Bullet aktif
                 Container(
                   height: 10,
                   width: 10,
