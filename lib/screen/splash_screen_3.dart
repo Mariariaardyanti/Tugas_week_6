@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:week_6/screen/login.dart';
+
 
 class MySplashScreen3 extends StatelessWidget {
   const MySplashScreen3({super.key});
@@ -82,7 +84,12 @@ class MySplashScreen3 extends StatelessWidget {
                 width: double.infinity,
                 height: 30,
                 child: ElevatedButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                        MaterialPageRoute(builder: (context) => const Login()),
+                    );
+                  },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: const Color.fromARGB(255, 53, 123, 199),
                     foregroundColor: Colors.white,
