@@ -10,7 +10,7 @@ class Login extends StatelessWidget{
         child: Center(
         child: Container(
           padding: const EdgeInsets.all(20.0),
-          child: const Column(
+          child:  Column(
             children: [
               SizedBox(height: 40),
               Icon(Icons.shopping_bag, size: 80, color: Colors.blue),
@@ -29,6 +29,11 @@ class Login extends StatelessWidget{
               keyboardType: TextInputType.emailAddress,
               decoration: InputDecoration(
                 labelText: 'Email',
+                hintText: 'Masukan email anda',
+                prefixIcon: const Icon(Icons.email_outlined),
+                border: OutlineInputBorder(
+                  borderRadius: BorderRadius.circular(12),
+                ),
               ),
             )
             ],
