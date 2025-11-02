@@ -76,6 +76,11 @@ class MySplashScreen extends StatelessWidget {
                 ),
               ],
             ),
+            const SizedBox(height: 40),
+ElevatedButton(
+  onPressed: () {},
+  child: const Text("Continue"),
+),
           ],
         ),
       ),
