@@ -51,6 +51,7 @@ class Login extends StatelessWidget{
                 labelText: 'Password',
                 hintText: 'Masukan Password anda',
                 prefixIcon: const Icon(Icons.lock_outline),
+                suffixIcon: const Icon(Icons.visibility_off_outlined),
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12),
                 ),
