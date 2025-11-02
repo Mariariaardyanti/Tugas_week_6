@@ -23,8 +23,16 @@ class Login extends StatelessWidget{
               Text(
                 "Silakan login untuk melanjutkan",
                 style: TextStyle(fontSize: 16, color: Colors.black54),
-              )
+              ),
+               SizedBox(height: 60),
+            TextField(
+              keyboardType: TextInputType.emailAddress,
+              decoration: InputDecoration(
+                labelText: 'Email',
+              ),
+            )
             ],
+           
           ),
         )
       ),
