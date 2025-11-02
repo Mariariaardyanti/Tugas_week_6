@@ -79,7 +79,7 @@ class Login extends StatelessWidget{
             Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 10),
                 child: SizedBox(
-                  width: double.infinity,
+                  width: 300,
                   height: 50,
                   child: ElevatedButton(
                     onPressed: () {},
@@ -94,7 +94,7 @@ class Login extends StatelessWidget{
                     child: const Text(
                       "Login",
                       style: TextStyle(
-                        fontSize: 18,
+                        fontSize: 15,
                         fontWeight: FontWeight.bold,
                       ),
                     ),
@@ -110,12 +110,35 @@ class Login extends StatelessWidget{
                 ),
                 Expanded(child: Divider(thickness: 1)),
             ],
-          )
-            ],
-            
           ),
-        )
+          SizedBox(height: 10),
+          SizedBox(
+            width: 300,
+            height: 40,
+            child: ElevatedButton.icon(
+              onPressed: () {},
+              style: ElevatedButton.styleFrom(
+      backgroundColor: Colors.white,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(12),
+        side: const BorderSide(color: Colors.grey),
       ),
+    ),
+    icon: Image.asset(
+      "assets/images/google.jpg",
+      height: 24,
+      width: 24,
+    ),
+    label: const Text(
+      "Login dengan Google",
+      style: TextStyle(color: Colors.black87),
+    ),
+  ),
+),
+            ],
+            ),
+          )
+        ),
       ),
     );
   }
