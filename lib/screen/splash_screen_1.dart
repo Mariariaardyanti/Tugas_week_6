@@ -7,7 +7,7 @@ class MySplashScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white, // biar kontras
+      backgroundColor: Colors.white, 
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
@@ -40,7 +40,7 @@ class MySplashScreen extends StatelessWidget {
               "Forget to bring your wallet?\nDon't worry, shop digitally with us!",
               textAlign: TextAlign.center,
               style: TextStyle(
-                fontSize: 16,
+                fontSize: 12,
                 color: Colors.black54,
               ),
             ),
@@ -53,17 +53,16 @@ class MySplashScreen extends StatelessWidget {
                   width: 10,
                   decoration: const BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Color.fromARGB(255, 53, 123, 199), // hijau lembut
+                    color: Color.fromARGB(255, 53, 123, 199), 
                   ),
                 ),
-                const SizedBox(width: 8), // jarak antar bullet
-                // Bullet nonaktif
+                const SizedBox(width: 8), 
                 Container(
                   height: 10,
                   width: 10,
                   decoration: const BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Color.fromARGB(255, 184, 216, 227), // abu terang
+                    color: Color.fromARGB(255, 184, 216, 227),
                   ),
                 ),
                 const SizedBox(width: 8),
@@ -72,7 +71,7 @@ class MySplashScreen extends StatelessWidget {
                   width: 10,
                   decoration: const BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Color.fromARGB(255, 184, 216, 227), // abu terang
+                    color: Color.fromARGB(255, 184, 216, 227), 
                   ),
                 ),
               ],
